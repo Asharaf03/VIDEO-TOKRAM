@@ -1,0 +1,1742 @@
+{
+ "part": 5,
+ "total": 5,
+ "clip": "/tmp/claude-0/s/042563402725/scratchpad/parts/part5_cut.mp4",
+ "duration": 142.973,
+ "words": [
+  {
+   "text": "Saya",
+   "start": 0.14,
+   "end": 0.25
+  },
+  {
+   "text": "belum",
+   "start": 0.45,
+   "end": 0.51
+  },
+  {
+   "text": "cakap",
+   "start": 0.51,
+   "end": 0.77
+  },
+  {
+   "text": "pasal",
+   "start": 0.77,
+   "end": 1.02
+  },
+  {
+   "text": "medium",
+   "start": 1.02,
+   "end": 1.29
+  },
+  {
+   "text": "lagi.",
+   "start": 1.38,
+   "end": 1.64
+  },
+  {
+   "text": "Medium?",
+   "start": 1.98,
+   "end": 2.2
+  },
+  {
+   "text": "Oh,",
+   "start": 2.2,
+   "end": 2.42
+  },
+  {
+   "text": "okey,",
+   "start": 2.42,
+   "end": 2.55
+  },
+  {
+   "text": "Tok.",
+   "start": 2.7,
+   "end": 2.84
+  },
+  {
+   "text": "So,",
+   "start": 2.84,
+   "end": 3.31
+  },
+  {
+   "text": "medium",
+   "start": 3.31,
+   "end": 3.32
+  },
+  {
+   "text": "kalau,",
+   "start": 3.57,
+   "end": 3.9
+  },
+  {
+   "text": "tak",
+   "start": 3.9,
+   "end": 4.09
+  },
+  {
+   "text": "tahulah.",
+   "start": 4.09,
+   "end": 4.76
+  },
+  {
+   "text": "You",
+   "start": 4.76,
+   "end": 5.18
+  },
+  {
+   "text": "boleh",
+   "start": 5.18,
+   "end": 5.35
+  },
+  {
+   "text": "try,",
+   "start": 5.49,
+   "end": 5.68
+  },
+  {
+   "text": "okay?",
+   "start": 5.71,
+   "end": 6.26
+  },
+  {
+   "text": "Dia",
+   "start": 6.26,
+   "end": 6.8
+  },
+  {
+   "text": "boleh",
+   "start": 6.8,
+   "end": 6.85
+  },
+  {
+   "text": "try",
+   "start": 6.85,
+   "end": 7.11
+  },
+  {
+   "text": "tak?",
+   "start": 7.11,
+   "end": 7.52
+  },
+  {
+   "text": "Kalau",
+   "start": 7.88,
+   "end": 7.95
+  },
+  {
+   "text": "tak",
+   "start": 7.95,
+   "end": 8.2
+  },
+  {
+   "text": "beli.",
+   "start": 8.2,
+   "end": 8.78
+  },
+  {
+   "text": "Eh,",
+   "start": 8.78,
+   "end": 9.02
+  },
+  {
+   "text": "sorry,",
+   "start": 9.09,
+   "end": 9.46
+  },
+  {
+   "text": "Tok.",
+   "start": 9.46,
+   "end": 9.93
+  },
+  {
+   "text": "Tapi",
+   "start": 10.33,
+   "end": 10.57
+  },
+  {
+   "text": "dekat,",
+   "start": 10.57,
+   "end": 11.31
+  },
+  {
+   "text": "dekat.",
+   "start": 11.31,
+   "end": 11.53
+  },
+  {
+   "text": "Haa,",
+   "start": 11.56,
+   "end": 11.76
+  },
+  {
+   "text": "dia",
+   "start": 11.87,
+   "end": 11.89
+  },
+  {
+   "text": "ada",
+   "start": 11.89,
+   "end": 12.02
+  },
+  {
+   "text": "tip",
+   "start": 12.02,
+   "end": 12.15
+  },
+  {
+   "text": "tester",
+   "start": 12.15,
+   "end": 12.42
+  },
+  {
+   "text": "kan.",
+   "start": 12.42,
+   "end": 12.71
+  },
+  {
+   "text": "Ada",
+   "start": 12.82,
+   "end": 12.98
+  },
+  {
+   "text": "tester",
+   "start": 13.13,
+   "end": 13.5
+  },
+  {
+   "text": "kan.",
+   "start": 13.5,
+   "end": 13.96
+  },
+  {
+   "text": "So,",
+   "start": 14.42,
+   "end": 14.58
+  },
+  {
+   "text": "korang",
+   "start": 14.73,
+   "end": 15.1
+  },
+  {
+   "text": "pergi",
+   "start": 15.1,
+   "end": 15.53
+  },
+  {
+   "text": "motor,",
+   "start": 15.53,
+   "end": 16.16
+  },
+  {
+   "text": "tester",
+   "start": 16.16,
+   "end": 16.47
+  },
+  {
+   "text": "tu.",
+   "start": 16.56,
+   "end": 16.9
+  },
+  {
+   "text": "Kalau",
+   "start": 17.35,
+   "end": 17.41
+  },
+  {
+   "text": "korang",
+   "start": 17.41,
+   "end": 18.02
+  },
+  {
+   "text": "punya",
+   "start": 18.02,
+   "end": 18.52
+  },
+  {
+   "text": "cue",
+   "start": 18.52,
+   "end": 18.54
+  },
+  {
+   "text": "17.5",
+   "start": 18.69,
+   "end": 19.77
+  },
+  {
+   "text": "ke",
+   "start": 19.77,
+   "end": 19.88
+  },
+  {
+   "text": "bawah,",
+   "start": 19.97,
+   "end": 20.72
+  },
+  {
+   "text": "saya",
+   "start": 20.72,
+   "end": 21.67
+  },
+  {
+   "text": "recommend",
+   "start": 21.67,
+   "end": 21.88
+  },
+  {
+   "text": "medium.",
+   "start": 21.89,
+   "end": 22.7
+  },
+  {
+   "text": "Sargeous",
+   "start": 22.96,
+   "end": 23.1
+  },
+  {
+   "text": "medium.",
+   "start": 23.27,
+   "end": 23.58
+  },
+  {
+   "text": "Tok,",
+   "start": 23.58,
+   "end": 23.74
+  },
+  {
+   "text": "sargeous",
+   "start": 23.74,
+   "end": 23.92
+  },
+  {
+   "text": "medium.",
+   "start": 24.05,
+   "end": 24.24
+  },
+  {
+   "text": "Tok,",
+   "start": 24.24,
+   "end": 24.56
+  },
+  {
+   "text": "dia",
+   "start": 24.56,
+   "end": 24.88
+  },
+  {
+   "text": "ada",
+   "start": 24.88,
+   "end": 24.92
+  },
+  {
+   "text": "main",
+   "start": 24.92,
+   "end": 25.2
+  },
+  {
+   "text": "dengan",
+   "start": 25.2,
+   "end": 25.55
+  },
+  {
+   "text": "berat",
+   "start": 25.55,
+   "end": 25.86
+  },
+  {
+   "text": "juga?",
+   "start": 25.86,
+   "end": 26.38
+  },
+  {
+   "text": "Haa,",
+   "start": 26.38,
+   "end": 26.58
+  },
+  {
+   "text": "betul",
+   "start": 26.58,
+   "end": 26.63
+  },
+  {
+   "text": "tak?",
+   "start": 26.63,
+   "end": 26.84
+  },
+  {
+   "text": "Tip",
+   "start": 26.92,
+   "end": 26.96
+  },
+  {
+   "text": "ni",
+   "start": 26.96,
+   "end": 27.04
+  },
+  {
+   "text": "kan?",
+   "start": 27.16,
+   "end": 27.3
+  },
+  {
+   "text": "Oh,",
+   "start": 27.3,
+   "end": 27.56
+  },
+  {
+   "text": "ya.",
+   "start": 27.56,
+   "end": 27.84
+  },
+  {
+   "text": "Dia",
+   "start": 28.2,
+   "end": 28.35
+  },
+  {
+   "text": "akan",
+   "start": 28.51,
+   "end": 29.03
+  },
+  {
+   "text": "bagi",
+   "start": 29.03,
+   "end": 29.7
+  },
+  {
+   "text": "you",
+   "start": 29.85,
+   "end": 30.24
+  },
+  {
+   "text": "a",
+   "start": 30.24,
+   "end": 30.39
+  },
+  {
+   "text": "proper,",
+   "start": 30.39,
+   "end": 31.62
+  },
+  {
+   "text": "you",
+   "start": 31.62,
+   "end": 31.89
+  },
+  {
+   "text": "know,",
+   "start": 31.89,
+   "end": 32.44
+  },
+  {
+   "text": "pressure",
+   "start": 32.44,
+   "end": 33.02
+  },
+  {
+   "text": "kat",
+   "start": 33.02,
+   "end": 33.6
+  },
+  {
+   "text": "belakang",
+   "start": 33.6,
+   "end": 34.19
+  },
+  {
+   "text": "ni.",
+   "start": 34.19,
+   "end": 34.68
+  },
+  {
+   "text": "Contoh,",
+   "start": 34.72,
+   "end": 35.13
+  },
+  {
+   "text": "makin",
+   "start": 35.13,
+   "end": 35.41
+  },
+  {
+   "text": "ringan",
+   "start": 35.41,
+   "end": 35.72
+  },
+  {
+   "text": "Qtu,",
+   "start": 35.78,
+   "end": 36.1
+  },
+  {
+   "text": "tip",
+   "start": 36.1,
+   "end": 36.56
+  },
+  {
+   "text": "yang",
+   "start": 36.56,
+   "end": 37.02
+  },
+  {
+   "text": "sesuai",
+   "start": 37.02,
+   "end": 37.04
+  },
+  {
+   "text": "adalah?",
+   "start": 37.33,
+   "end": 37.74
+  },
+  {
+   "text": "Makin",
+   "start": 38.08,
+   "end": 38.51
+  },
+  {
+   "text": "lebih",
+   "start": 38.51,
+   "end": 38.94
+  },
+  {
+   "text": "tebal",
+   "start": 38.94,
+   "end": 39.37
+  },
+  {
+   "text": "sikit.",
+   "start": 39.37,
+   "end": 40.1
+  },
+  {
+   "text": "Makin",
+   "start": 40.16,
+   "end": 40.28
+  },
+  {
+   "text": "lebih",
+   "start": 40.28,
+   "end": 40.47
+  },
+  {
+   "text": "tebal?",
+   "start": 40.47,
+   "end": 40.8
+  },
+  {
+   "text": "Lebih",
+   "start": 40.88,
+   "end": 41.11
+  },
+  {
+   "text": "kuat",
+   "start": 41.19,
+   "end": 41.35
+  },
+  {
+   "text": "sikit",
+   "start": 41.35,
+   "end": 41.6
+  },
+  {
+   "text": "tip",
+   "start": 41.7,
+   "end": 41.85
+  },
+  {
+   "text": "tu.",
+   "start": 41.85,
+   "end": 42.22
+  },
+  {
+   "text": "Oh,",
+   "start": 42.26,
+   "end": 42.4
+  },
+  {
+   "text": "okey,",
+   "start": 42.4,
+   "end": 42.66
+  },
+  {
+   "text": "okey,",
+   "start": 42.66,
+   "end": 42.92
+  },
+  {
+   "text": "okey.",
+   "start": 42.92,
+   "end": 43.27
+  },
+  {
+   "text": "Faham.",
+   "start": 43.6,
+   "end": 43.94
+  },
+  {
+   "text": "Ya.",
+   "start": 44.26,
+   "end": 44.4
+  },
+  {
+   "text": "Kalau",
+   "start": 44.4,
+   "end": 45.04
+  },
+  {
+   "text": "you",
+   "start": 45.04,
+   "end": 45.22
+  },
+  {
+   "text": "pakai",
+   "start": 45.35,
+   "end": 45.75
+  },
+  {
+   "text": "ini",
+   "start": 45.75,
+   "end": 46.04
+  },
+  {
+   "text": "ringan,",
+   "start": 46.1,
+   "end": 46.94
+  },
+  {
+   "text": "lepas",
+   "start": 47.04,
+   "end": 47.22
+  },
+  {
+   "text": "tu",
+   "start": 47.22,
+   "end": 47.35
+  },
+  {
+   "text": "you",
+   "start": 47.35,
+   "end": 47.53
+  },
+  {
+   "text": "pakai",
+   "start": 47.53,
+   "end": 47.76
+  },
+  {
+   "text": "soft,",
+   "start": 47.86,
+   "end": 48.19
+  },
+  {
+   "text": "boleh",
+   "start": 48.48,
+   "end": 48.6
+  },
+  {
+   "text": "juga.",
+   "start": 48.79,
+   "end": 49.18
+  },
+  {
+   "text": "Boleh.",
+   "start": 49.44,
+   "end": 49.74
+  },
+  {
+   "text": "Terserah.",
+   "start": 49.92,
+   "end": 50.46
+  },
+  {
+   "text": "Tapi",
+   "start": 50.46,
+   "end": 51.35
+  },
+  {
+   "text": "advisable",
+   "start": 51.35,
+   "end": 51.77
+  },
+  {
+   "text": "tu,",
+   "start": 51.86,
+   "end": 52.18
+  },
+  {
+   "text": "saya",
+   "start": 52.18,
+   "end": 52.92
+  },
+  {
+   "text": "lagi",
+   "start": 52.92,
+   "end": 53.66
+  },
+  {
+   "text": "suka",
+   "start": 53.66,
+   "end": 54.34
+  },
+  {
+   "text": "yang",
+   "start": 54.66,
+   "end": 56.08
+  },
+  {
+   "text": "17.5",
+   "start": 56.08,
+   "end": 56.82
+  },
+  {
+   "text": "ke",
+   "start": 56.93,
+   "end": 57.02
+  },
+  {
+   "text": "atas",
+   "start": 57.02,
+   "end": 57.3
+  },
+  {
+   "text": "tu",
+   "start": 57.3,
+   "end": 57.5
+  },
+  {
+   "text": "pakai",
+   "start": 57.5,
+   "end": 57.75
+  },
+  {
+   "text": "soft.",
+   "start": 57.75,
+   "end": 58.04
+  },
+  {
+   "text": "Faham,",
+   "start": 58.04,
+   "end": 59.1
+  },
+  {
+   "text": "faham.",
+   "start": 59.1,
+   "end": 59.82
+  },
+  {
+   "text": "Ya.",
+   "start": 59.82,
+   "end": 59.96
+  },
+  {
+   "text": "mana",
+   "start": 60.27,
+   "end": 60.7
+  },
+  {
+   "text": "yang",
+   "start": 60.78,
+   "end": 61.46
+  },
+  {
+   "text": "contoh",
+   "start": 61.61,
+   "end": 62.16
+  },
+  {
+   "text": "lah,",
+   "start": 62.16,
+   "end": 62.34
+  },
+  {
+   "text": "10",
+   "start": 62.73,
+   "end": 62.79
+  },
+  {
+   "text": "kaki",
+   "start": 62.79,
+   "end": 63.08
+  },
+  {
+   "text": "tarik",
+   "start": 63.08,
+   "end": 63.43
+  },
+  {
+   "text": "ke",
+   "start": 63.48,
+   "end": 63.57
+  },
+  {
+   "text": "apa,",
+   "start": 63.66,
+   "end": 63.88
+  },
+  {
+   "text": "apa",
+   "start": 63.96,
+   "end": 64.04
+  },
+  {
+   "text": "itu.",
+   "start": 64.2,
+   "end": 64.38
+  },
+  {
+   "text": "Dia",
+   "start": 64.38,
+   "end": 65.79
+  },
+  {
+   "text": "bukan",
+   "start": 65.79,
+   "end": 66.14
+  },
+  {
+   "text": "pasal",
+   "start": 66.14,
+   "end": 66.48
+  },
+  {
+   "text": "tip",
+   "start": 66.54,
+   "end": 66.73
+  },
+  {
+   "text": "ya.",
+   "start": 66.73,
+   "end": 66.98
+  },
+  {
+   "text": "Anyway,",
+   "start": 67.24,
+   "end": 67.38
+  },
+  {
+   "text": "berapa",
+   "start": 67.38,
+   "end": 67.6
+  },
+  {
+   "text": "harga",
+   "start": 67.6,
+   "end": 67.72
+  },
+  {
+   "text": "ni?",
+   "start": 67.82,
+   "end": 68.0
+  },
+  {
+   "text": "Okey,",
+   "start": 68.28,
+   "end": 68.42
+  },
+  {
+   "text": "yang",
+   "start": 68.42,
+   "end": 68.93
+  },
+  {
+   "text": "ni",
+   "start": 68.93,
+   "end": 69.14
+  },
+  {
+   "text": "tip",
+   "start": 69.24,
+   "end": 69.5
+  },
+  {
+   "text": "kita",
+   "start": 69.65,
+   "end": 70.04
+  },
+  {
+   "text": "solve",
+   "start": 70.04,
+   "end": 70.31
+  },
+  {
+   "text": "dengan",
+   "start": 70.69,
+   "end": 70.81
+  },
+  {
+   "text": "medium",
+   "start": 70.81,
+   "end": 71.24
+  },
+  {
+   "text": "sama",
+   "start": 71.24,
+   "end": 71.48
+  },
+  {
+   "text": "harga.",
+   "start": 71.48,
+   "end": 71.78
+  },
+  {
+   "text": "RM55,",
+   "start": 71.92,
+   "end": 72.48
+  },
+  {
+   "text": "Tok.",
+   "start": 72.48,
+   "end": 72.92
+  },
+  {
+   "text": "Dalam",
+   "start": 72.92,
+   "end": 73.33
+  },
+  {
+   "text": "ni",
+   "start": 73.33,
+   "end": 73.74
+  },
+  {
+   "text": "ada",
+   "start": 73.74,
+   "end": 73.92
+  },
+  {
+   "text": "3?",
+   "start": 74.05,
+   "end": 74.46
+  },
+  {
+   "text": "RM55.",
+   "start": 74.82,
+   "end": 75.66
+  },
+  {
+   "text": "RM55.",
+   "start": 76.26,
+   "end": 76.66
+  },
+  {
+   "text": "Kalau",
+   "start": 76.97,
+   "end": 77.05
+  },
+  {
+   "text": "3,",
+   "start": 77.05,
+   "end": 77.39
+  },
+  {
+   "text": "combo",
+   "start": 77.39,
+   "end": 77.825
+  },
+  {
+   "text": "dia",
+   "start": 77.825,
+   "end": 78.26
+  },
+  {
+   "text": "jadi",
+   "start": 78.26,
+   "end": 78.62
+  },
+  {
+   "text": "RM150.",
+   "start": 78.62,
+   "end": 79.28
+  },
+  {
+   "text": "Oh,",
+   "start": 79.64,
+   "end": 80.33
+  },
+  {
+   "text": "yes.",
+   "start": 80.33,
+   "end": 80.61
+  },
+  {
+   "text": "Itulah",
+   "start": 80.61,
+   "end": 81.25
+  },
+  {
+   "text": "harga",
+   "start": 81.25,
+   "end": 81.46
+  },
+  {
+   "text": "dia.",
+   "start": 81.56,
+   "end": 81.97
+  },
+  {
+   "text": "Tapi,",
+   "start": 82.33,
+   "end": 82.69
+  },
+  {
+   "text": "you",
+   "start": 82.69,
+   "end": 83.68
+  },
+  {
+   "text": "all",
+   "start": 83.68,
+   "end": 83.81
+  },
+  {
+   "text": "try",
+   "start": 83.81,
+   "end": 84.37
+  },
+  {
+   "text": "lah.",
+   "start": 84.37,
+   "end": 85.43
+  },
+  {
+   "text": "Pergi,",
+   "start": 85.63,
+   "end": 85.85
+  },
+  {
+   "text": "kalau",
+   "start": 85.85,
+   "end": 86.41
+  },
+  {
+   "text": "saya",
+   "start": 86.41,
+   "end": 86.67
+  },
+  {
+   "text": "tak",
+   "start": 86.67,
+   "end": 86.92
+  },
+  {
+   "text": "nak",
+   "start": 86.92,
+   "end": 87.17
+  },
+  {
+   "text": "cakap",
+   "start": 87.17,
+   "end": 87.59
+  },
+  {
+   "text": "lah.",
+   "start": 87.59,
+   "end": 87.89
+  },
+  {
+   "text": "Tip",
+   "start": 87.89,
+   "end": 89.015
+  },
+  {
+   "text": "ni",
+   "start": 89.015,
+   "end": 90.14
+  },
+  {
+   "text": "bagus.",
+   "start": 90.14,
+   "end": 90.83
+  },
+  {
+   "text": "Okey.",
+   "start": 91.09,
+   "end": 91.25
+  },
+  {
+   "text": "Pergi",
+   "start": 91.25,
+   "end": 91.87
+  },
+  {
+   "text": "try",
+   "start": 91.87,
+   "end": 91.99
+  },
+  {
+   "text": "sendiri.",
+   "start": 92.18,
+   "end": 92.88
+  },
+  {
+   "text": "Pergi",
+   "start": 92.88,
+   "end": 94.44
+  },
+  {
+   "text": "try",
+   "start": 94.44,
+   "end": 94.75
+  },
+  {
+   "text": "dekat",
+   "start": 94.75,
+   "end": 95.07
+  },
+  {
+   "text": "Immortal",
+   "start": 95.07,
+   "end": 95.79
+  },
+  {
+   "text": "cue,",
+   "start": 95.79,
+   "end": 95.89
+  },
+  {
+   "text": "mana-mana",
+   "start": 96.01,
+   "end": 96.27
+  },
+  {
+   "text": "cawangan.",
+   "start": 96.32,
+   "end": 96.74
+  },
+  {
+   "text": "Mana-mana",
+   "start": 96.77,
+   "end": 97.02
+  },
+  {
+   "text": "cawangan.",
+   "start": 97.08,
+   "end": 97.37
+  },
+  {
+   "text": "Okey.",
+   "start": 97.43,
+   "end": 97.57
+  },
+  {
+   "text": "Soft,",
+   "start": 98.23,
+   "end": 98.51
+  },
+  {
+   "text": "medium.",
+   "start": 98.55,
+   "end": 98.93
+  },
+  {
+   "text": "Make",
+   "start": 98.93,
+   "end": 100.34
+  },
+  {
+   "text": "sure",
+   "start": 100.34,
+   "end": 100.63
+  },
+  {
+   "text": "cawangan",
+   "start": 100.63,
+   "end": 101.33
+  },
+  {
+   "text": "yang",
+   "start": 101.33,
+   "end": 101.53
+  },
+  {
+   "text": "you",
+   "start": 101.53,
+   "end": 101.68
+  },
+  {
+   "text": "beri",
+   "start": 101.68,
+   "end": 101.94
+  },
+  {
+   "text": "letak",
+   "start": 101.94,
+   "end": 102.31
+  },
+  {
+   "text": "tu,",
+   "start": 102.31,
+   "end": 102.49
+  },
+  {
+   "text": "soft",
+   "start": 102.71,
+   "end": 102.89
+  },
+  {
+   "text": "tu",
+   "start": 103.02,
+   "end": 103.1
+  },
+  {
+   "text": "letak",
+   "start": 103.1,
+   "end": 103.63
+  },
+  {
+   "text": "17.5",
+   "start": 103.94,
+   "end": 104.36
+  },
+  {
+   "text": "ke",
+   "start": 104.45,
+   "end": 104.55
+  },
+  {
+   "text": "atas.",
+   "start": 104.55,
+   "end": 105.05
+  },
+  {
+   "text": "Kita",
+   "start": 105.05,
+   "end": 105.85
+  },
+  {
+   "text": "buat",
+   "start": 105.85,
+   "end": 105.87
+  },
+  {
+   "text": "tagging",
+   "start": 106.16,
+   "end": 106.57
+  },
+  {
+   "text": "tu",
+   "start": 106.57,
+   "end": 106.79
+  },
+  {
+   "text": "lepas",
+   "start": 106.79,
+   "end": 106.97
+  },
+  {
+   "text": "ni.",
+   "start": 106.97,
+   "end": 107.17
+  },
+  {
+   "text": "17.5",
+   "start": 107.6,
+   "end": 107.95
+  },
+  {
+   "text": "ke",
+   "start": 107.95,
+   "end": 108.01
+  },
+  {
+   "text": "atas.",
+   "start": 108.11,
+   "end": 108.39
+  },
+  {
+   "text": "Try.",
+   "start": 108.79,
+   "end": 108.97
+  },
+  {
+   "text": "Try",
+   "start": 109.17,
+   "end": 109.23
+  },
+  {
+   "text": "soft.",
+   "start": 109.48,
+   "end": 109.85
+  },
+  {
+   "text": "Lepas",
+   "start": 110.29,
+   "end": 110.5
+  },
+  {
+   "text": "tu",
+   "start": 110.6,
+   "end": 110.77
+  },
+  {
+   "text": "17.5",
+   "start": 110.77,
+   "end": 111.37
+  },
+  {
+   "text": "ke",
+   "start": 111.37,
+   "end": 111.43
+  },
+  {
+   "text": "bawah.",
+   "start": 111.53,
+   "end": 111.79
+  },
+  {
+   "text": "Medium.",
+   "start": 112.23,
+   "end": 112.51
+  },
+  {
+   "text": "Medium.",
+   "start": 112.93,
+   "end": 113.29
+  },
+  {
+   "text": "Okey,",
+   "start": 113.29,
+   "end": 113.81
+  },
+  {
+   "text": "pilih",
+   "start": 113.81,
+   "end": 114.01
+  },
+  {
+   "text": "tu.",
+   "start": 114.12,
+   "end": 114.39
+  },
+  {
+   "text": "Supaya",
+   "start": 114.39,
+   "end": 115.05
+  },
+  {
+   "text": "diorang",
+   "start": 115.05,
+   "end": 115.65
+  },
+  {
+   "text": "boleh",
+   "start": 115.65,
+   "end": 116.14
+  },
+  {
+   "text": "test",
+   "start": 116.14,
+   "end": 116.55
+  },
+  {
+   "text": "benda",
+   "start": 116.62,
+   "end": 116.83
+  },
+  {
+   "text": "tu.",
+   "start": 116.83,
+   "end": 117.11
+  },
+  {
+   "text": "Betul.",
+   "start": 117.13,
+   "end": 117.29
+  },
+  {
+   "text": "Dan",
+   "start": 117.29,
+   "end": 117.73
+  },
+  {
+   "text": "jangan",
+   "start": 117.73,
+   "end": 118.17
+  },
+  {
+   "text": "lupa",
+   "start": 118.17,
+   "end": 118.54
+  },
+  {
+   "text": "pakai",
+   "start": 118.54,
+   "end": 119.02
+  },
+  {
+   "text": "cok",
+   "start": 119.02,
+   "end": 119.3
+  },
+  {
+   "text": "ni.",
+   "start": 119.3,
+   "end": 119.83
+  },
+  {
+   "text": "Kawin",
+   "start": 119.83,
+   "end": 120.35
+  },
+  {
+   "text": "kan",
+   "start": 120.35,
+   "end": 120.5
+  },
+  {
+   "text": "dia.",
+   "start": 120.66,
+   "end": 121.03
+  },
+  {
+   "text": "Ha,",
+   "start": 121.25,
+   "end": 121.29
+  },
+  {
+   "text": "ni",
+   "start": 121.29,
+   "end": 121.42
+  },
+  {
+   "text": "kawin",
+   "start": 121.48,
+   "end": 121.74
+  },
+  {
+   "text": "dia.",
+   "start": 121.74,
+   "end": 122.15
+  },
+  {
+   "text": "Nanti",
+   "start": 122.15,
+   "end": 122.65
+  },
+  {
+   "text": "jadi",
+   "start": 122.65,
+   "end": 122.71
+  },
+  {
+   "text": "kawin",
+   "start": 122.71,
+   "end": 123.01
+  },
+  {
+   "text": "dengan",
+   "start": 123.01,
+   "end": 123.38
+  },
+  {
+   "text": "bapuk.",
+   "start": 123.45,
+   "end": 123.95
+  },
+  {
+   "text": "Okey.",
+   "start": 124.27,
+   "end": 124.79
+  },
+  {
+   "text": "So,",
+   "start": 125.15,
+   "end": 125.67
+  },
+  {
+   "text": "itu",
+   "start": 125.68,
+   "end": 125.87
+  },
+  {
+   "text": "sahaja",
+   "start": 125.97,
+   "end": 126.29
+  },
+  {
+   "text": "guys",
+   "start": 126.39,
+   "end": 126.65
+  },
+  {
+   "text": "daripada",
+   "start": 126.96,
+   "end": 127.31
+  },
+  {
+   "text": "kita.",
+   "start": 127.31,
+   "end": 127.61
+  },
+  {
+   "text": "Dan",
+   "start": 127.61,
+   "end": 127.95
+  },
+  {
+   "text": "kalau",
+   "start": 127.95,
+   "end": 128.07
+  },
+  {
+   "text": "korang",
+   "start": 128.24,
+   "end": 128.41
+  },
+  {
+   "text": "nak",
+   "start": 128.41,
+   "end": 128.58
+  },
+  {
+   "text": "tahu,",
+   "start": 128.58,
+   "end": 128.85
+  },
+  {
+   "text": "ini",
+   "start": 128.85,
+   "end": 129.76
+  },
+  {
+   "text": "adalah",
+   "start": 129.76,
+   "end": 129.96
+  },
+  {
+   "text": "tip",
+   "start": 129.98,
+   "end": 130.35
+  },
+  {
+   "text": "dan",
+   "start": 130.35,
+   "end": 130.54
+  },
+  {
+   "text": "juga",
+   "start": 130.54,
+   "end": 130.81
+  },
+  {
+   "text": "cok",
+   "start": 130.81,
+   "end": 131.15
+  },
+  {
+   "text": "Tok",
+   "start": 131.15,
+   "end": 131.46
+  },
+  {
+   "text": "Ram",
+   "start": 131.46,
+   "end": 131.67
+  },
+  {
+   "text": "guys.",
+   "start": 131.68,
+   "end": 132.3
+  },
+  {
+   "text": "Okey.",
+   "start": 132.47,
+   "end": 132.59
+  },
+  {
+   "text": "So,",
+   "start": 132.79,
+   "end": 132.99
+  },
+  {
+   "text": "mana",
+   "start": 133.1,
+   "end": 133.2
+  },
+  {
+   "text": "nak",
+   "start": 133.2,
+   "end": 133.36
+  },
+  {
+   "text": "dapatkan",
+   "start": 133.36,
+   "end": 133.8
+  },
+  {
+   "text": "tip",
+   "start": 133.85,
+   "end": 134.13
+  },
+  {
+   "text": "dan",
+   "start": 134.13,
+   "end": 134.29
+  },
+  {
+   "text": "cok",
+   "start": 134.42,
+   "end": 134.57
+  },
+  {
+   "text": "Tok",
+   "start": 134.57,
+   "end": 134.88
+  },
+  {
+   "text": "Ram",
+   "start": 134.88,
+   "end": 134.99
+  },
+  {
+   "text": "ni,",
+   "start": 134.99,
+   "end": 135.15
+  },
+  {
+   "text": "korang",
+   "start": 135.27,
+   "end": 135.33
+  },
+  {
+   "text": "boleh",
+   "start": 135.58,
+   "end": 135.74
+  },
+  {
+   "text": "dapatkan",
+   "start": 135.74,
+   "end": 136.19
+  },
+  {
+   "text": "dekat",
+   "start": 136.19,
+   "end": 136.43
+  },
+  {
+   "text": "semua",
+   "start": 136.5,
+   "end": 136.68
+  },
+  {
+   "text": "cawangan",
+   "start": 136.68,
+   "end": 137.09
+  },
+  {
+   "text": "Immortal",
+   "start": 137.09,
+   "end": 137.53
+  },
+  {
+   "text": "Cue Station",
+   "start": 137.53,
+   "end": 138.09
+  },
+  {
+   "text": "berdekatan",
+   "start": 138.35,
+   "end": 138.85
+  },
+  {
+   "text": "dengan",
+   "start": 138.85,
+   "end": 139.28
+  },
+  {
+   "text": "Okay.",
+   "start": 139.58,
+   "end": 139.94
+  },
+  {
+   "text": "So,",
+   "start": 139.94,
+   "end": 140.275
+  },
+  {
+   "text": "kita",
+   "start": 140.275,
+   "end": 140.61
+  },
+  {
+   "text": "jumpa",
+   "start": 140.61,
+   "end": 140.91
+  },
+  {
+   "text": "lagi,",
+   "start": 140.91,
+   "end": 141.38
+  },
+  {
+   "text": "guys.",
+   "start": 141.38,
+   "end": 141.64
+  },
+  {
+   "text": "Let's",
+   "start": 141.72,
+   "end": 141.92
+  },
+  {
+   "text": "go,",
+   "start": 142.03,
+   "end": 142.14
+  },
+  {
+   "text": "guys.",
+   "start": 142.14,
+   "end": 142.58
+  }
+ ],
+ "hook": [
+  "TIP MEDIUM",
+  "& HARGA RM55"
+ ],
+ "hook_dur": 3.4,
+ "tags": [
+  {
+   "at": 3.7,
+   "dur": 3.5,
+   "name": "TOK RAM",
+   "role": "Pengasas Tip & Cok"
+  },
+  {
+   "at": 9.1,
+   "dur": 1.9,
+   "name": "ACAP TRUMP",
+   "role": "Host"
+  }
+ ],
+ "segments": [
+  [
+   538.8,
+   605.9
+  ],
+  [
+   694.9,
+   702.4399999999999
+  ],
+  [
+   702.88,
+   707.6999999999999
+  ],
+  [
+   708.35,
+   711.04
+  ],
+  [
+   711.4200000000001,
+   754.2399999999999
+  ],
+  [
+   755.08,
+   769.5699999999999
+  ],
+  [
+   818.4,
+   821.6999999999999
+  ]
+ ]
+}

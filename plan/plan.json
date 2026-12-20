@@ -1,0 +1,20 @@
+{
+  "source": "Google Drive: copy_41D5BC22-C41C-469B-B6F7-1648A6ACABEC.MOV (13:42, 1080x1920)",
+  "parts": [
+    {"part": 1, "total": 5, "hook": ["KENAPA TOK RAM", "KELUAR TIP SENDIRI?"],
+     "ranges": [[0.0, 117.4]], "drop": [[29.7, 41.75]],
+     "tags": [{"at": 3.8, "name": "ACAP TRUMP", "role": "Host"}, {"at": 26.0, "name": "TOK RAM", "role": "Pengasas Tip & Cok"}]},
+    {"part": 2, "total": 5, "hook": ["CUE BERAT?", "PAKAI TIP SOFT!"],
+     "ranges": [[117.45, 224.0]],
+     "tags": [{"at": 118.2, "name": "ACAP TRUMP", "role": "Host"}, {"at": 125.0, "name": "TOK RAM", "role": "Pengasas Tip & Cok"}]},
+    {"part": 3, "total": 5, "hook": ["RAHSIA TIP", "BERBULU"],
+     "ranges": [[224.2, 227.6], [235.0, 389.6]],
+     "tags": [{"at": 236.0, "name": "TOK RAM", "role": "Pengasas Tip & Cok"}, {"at": 250.0, "name": "ACAP TRUMP", "role": "Host"}]},
+    {"part": 4, "total": 5, "hook": ["MAIN SNOOKER", "BUKAN PUKUL KUAT"],
+     "ranges": [[412.9, 517.95], [774.0, 810.95]],
+     "tags": [{"at": 414.0, "name": "TOK RAM", "role": "Pengasas Tip & Cok"}, {"at": 430.0, "name": "ACAP TRUMP", "role": "Host"}]},
+    {"part": 5, "total": 5, "hook": ["TIP MEDIUM", "& HARGA RM55"],
+     "ranges": [[538.8, 605.9], [694.9, 770.05], [818.4, 822.4]],
+     "tags": [{"at": 540.0, "name": "TOK RAM", "role": "Pengasas Tip & Cok"}, {"at": 697.0, "name": "ACAP TRUMP", "role": "Host"}]}
+  ]
+}
