@@ -67,6 +67,22 @@
     box-shadow: 0 14px 30px rgba(0,0,0,.45); display:flex; align-items:center; justify-content:center; }
   #cta .ball i { width:64px; height:64px; border-radius:50%; background:#fff; color:var(--maroon-dark);
     font-style:normal; font-family:"Anton"; font-size:38px; display:flex; align-items:center; justify-content:center; }
+
+  /* price sticker */
+  #price { position:absolute; right:54px; top:200px; width:330px; z-index:4; transform:rotate(6deg); text-align:center; }
+  #price .disc { width:330px; height:330px; border-radius:50%; background:var(--gold); color:var(--maroon-dark);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    box-shadow: 0 14px 0 rgba(0,0,0,.25), inset 0 0 0 10px rgba(122,30,36,.18); }
+  #price .lbl { font-weight:900; font-size:26px; letter-spacing:.16em; }
+  #price .amt { font-family:"Anton"; font-size:124px; line-height:.95; color:var(--maroon); }
+  #price .amt small { font-size:58px; vertical-align:top; position:relative; top:12px; margin-right:4px; }
+  #price .unit { font-weight:800; font-size:24px; letter-spacing:.1em; }
+  #combo { position:absolute; right:40px; top:540px; z-index:4; transform:rotate(-3deg);
+    background:var(--maroon); color:#fff; padding:16px 26px 18px; border-radius:14px; text-align:center;
+    border:4px solid var(--gold); box-shadow: 0 10px 0 rgba(0,0,0,.25); }
+  #combo .c1 { font-weight:900; font-size:26px; letter-spacing:.14em; color:var(--gold); }
+  #combo .c2 { font-family:"Anton"; font-size:70px; line-height:1; margin-top:4px; }
+  #combo .c2 span { font-size:34px; color:var(--cream); letter-spacing:.04em; }
 </style>
 </head>
 <body>
@@ -83,6 +99,9 @@
       <div id="by">BY <b>TOKRAM</b></div>
     </div>
 
+
+    <div id="price"><div class="disc"><div class="lbl">HARGA</div><div class="amt"><small>RM</small>55</div><div class="unit">SEBIJI</div></div></div>
+    <div id="combo"><div class="c1">COMBO 3 BIJI</div><div class="c2"><span>RM</span>150</div></div>
     <div class="chip" id="chipSoft"><span class="k">SOFT</span><span class="v">CUE 17.5 OZ KE ATAS</span></div>
     <div class="chip" id="chipMed"><span class="k">MEDIUM</span><span class="v">CUE 17.5 OZ KE BAWAH</span></div>
 
